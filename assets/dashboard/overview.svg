@@ -8,7 +8,7 @@
     <rect x="24" y="22" width="38" height="20" rx="4" fill="#161124" stroke="#3B276B" stroke-width="1"/>
     <text x="43" y="35.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#A78BFA">01</text>
     <text x="72" y="35.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#A78BFA" letter-spacing="1.2">JOAOSENS — ENGINEERING INTELLIGENCE</text>
-    <text x="856" y="35.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#71717A">SensLabs · Curitiba Paraná · senslabs.com.br</text>
+    <text x="856" y="35.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#71717A">GITHUB TELEMETRY</text>
     <text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FAFAFA" letter-spacing="-0.4">João Eduardo Sens</text>
     <text x="24" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#A1A1AA">An overview of the systems, technologies and engineering work behind my repositories.</text>
     <line x1="24" y1="106" x2="856" y2="106" stroke="#1E1E22" stroke-width="1"/>
@@ -32,7 +32,7 @@
     
     <text x="606" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#71717A" letter-spacing="0.8">TOTAL FORKS</text>
     <text x="606" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FAFAFA" letter-spacing="-0.4">0</text>
-    <text x="606" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">19 followers · 13 following</text>
+    <text x="606" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">Community forks of original work</text>
   </g>
   <g>
     <rect x="24" y="232" width="266" height="94" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>

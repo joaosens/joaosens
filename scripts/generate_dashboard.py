@@ -26,12 +26,9 @@ from scripts.processing.models import (
     RepositoryRecord,
 )
 from scripts.processing.validation import validate_metrics, validate_snapshot, validate_svg
-from scripts.rendering.collaboration import render_collaboration
 from scripts.rendering.domains import render_domains
-from scripts.rendering.featured import render_featured_projects
 from scripts.rendering.freshness import render_freshness
 from scripts.rendering.languages import render_languages
-from scripts.rendering.licenses import render_licenses
 from scripts.rendering.overview import render_overview
 
 logger = logging.getLogger("joaosens.dashboard")
@@ -114,14 +111,11 @@ def collect_snapshot(owner: str, client: GitHubClient) -> CollectionSnapshot:
 
 
 def render_all_svgs(metrics: DashboardMetrics) -> dict[str, str]:
-    """Render all 7 dashboard SVG panels in memory."""
+    """Render the active dashboard SVG panels in memory."""
     return {
         "overview.svg": render_overview(metrics),
         "languages.svg": render_languages(metrics),
-        "collaboration.svg": render_collaboration(metrics),
-        "licenses.svg": render_licenses(metrics),
         "domains.svg": render_domains(metrics),
-        "featured-projects.svg": render_featured_projects(metrics),
         "freshness.svg": render_freshness(metrics),
     }
 

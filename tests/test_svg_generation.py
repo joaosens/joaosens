@@ -64,10 +64,7 @@ def test_all_svgs_render_valid_xml_without_external_dependencies() -> None:
     assert set(svgs.keys()) == {
         "overview.svg",
         "languages.svg",
-        "collaboration.svg",
-        "licenses.svg",
         "domains.svg",
-        "featured-projects.svg",
         "freshness.svg",
     }
 

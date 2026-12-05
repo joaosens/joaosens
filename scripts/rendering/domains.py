@@ -52,7 +52,7 @@ def render_domains(metrics: DashboardMetrics) -> str:
     height = start_y + (rows_needed * cell_h) + ((rows_needed - 1) * gap_y) + 24
 
     header = draw_section_header(
-        "05",
+        "03",
         "ENGINEERING DOMAINS",
         "Repository classification grounded in metadata, topics, and curated architectural evidence",
         right_label=f"{len(metrics.domains)} DOMAINS",

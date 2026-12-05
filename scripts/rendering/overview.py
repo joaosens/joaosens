@@ -23,8 +23,7 @@ def render_overview(metrics: DashboardMetrics) -> str:
 
     profile = metrics.user_profile
     display_name = profile.name or metrics.owner
-    meta_parts = [p for p in [profile.company, profile.location, profile.blog] if p]
-    meta_line = " · ".join(meta_parts) if meta_parts else f"github.com/{metrics.owner}"
+    meta_line = "GITHUB TELEMETRY"
 
     if metrics.unique_contributors is not None:
         contrib_val = format_number(metrics.unique_contributors)
@@ -74,7 +73,7 @@ def render_overview(metrics: DashboardMetrics) -> str:
             card_h,
             "TOTAL FORKS",
             format_number(metrics.total_forks),
-            f"{profile.followers} followers · {profile.following} following",
+            "Community forks of original work",
         ),
         draw_metric_card(
             PADDING_X,
