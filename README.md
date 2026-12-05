@@ -1,3 +1,5 @@
+![PROFILE VIEWS](https://komarev.com/ghpvc/?username=joaosens&color=a855f7)
+
 # João Eduardo Sens
 
 ### Software Engineer | SaaS Architecture | AI & Automation
@@ -39,10 +41,6 @@ Currently focused on building robust software products, AI-driven systems, and e
 <br />
 
 <img src="./assets/dashboard/domains.svg" alt="Engineering Domains" width="880" />
-
-<br />
-
-<img src="./assets/dashboard/featured-projects.svg" alt="Featured Projects" width="880" />
 
 <br />
 

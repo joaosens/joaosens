@@ -28,7 +28,6 @@ from scripts.processing.models import (
 )
 from scripts.processing.validation import validate_metrics, validate_snapshot, validate_svg
 from scripts.rendering.domains import render_domains
-from scripts.rendering.featured import render_featured_projects
 from scripts.rendering.freshness import render_freshness
 from scripts.rendering.languages import render_languages
 from scripts.rendering.overview import render_overview
@@ -118,7 +117,6 @@ def render_all_svgs(metrics: DashboardMetrics) -> dict[str, str]:
         "overview.svg": render_overview(metrics),
         "languages.svg": render_languages(metrics),
         "domains.svg": render_domains(metrics),
-        "featured-projects.svg": render_featured_projects(metrics),
         "freshness.svg": render_freshness(metrics),
     }
 
