@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "domains": [
+    "SaaS & Full-Stack",
+    "Backend & APIs",
+    "AI & Automation",
+    "Data Engineering",
+    "Machine Learning",
+    "Creative Engineering",
+    "Developer Tools & Infrastructure"
+  ],
+  "repositories": {
+    "OrcaExato": {
+      "domain": "SaaS & Full-Stack",
+      "evidence": "Description: Deterministic CPQ engine for custom furniture with margin guard, 2D cutting plans, and Pix payments (TypeScript)."
+    },
+    "DocCerto": {
+      "domain": "SaaS & Full-Stack",
+      "evidence": "Description: B2B portal for automated document collection, validation, and compliance (TypeScript)."
+    },
+    "AthleticSystem": {
+      "domain": "SaaS & Full-Stack",
+      "evidence": "Description: Deterministic athletic performance tracking & gamified physiological telemetry platform (TypeScript)."
+    },
+    "SensLabs": {
+      "domain": "SaaS & Full-Stack",
+      "evidence": "Description: Static high-performance React hub for Sens Labs SaaS portfolio (TypeScript)."
+    },
+    "TemplateEstetica": {
+      "domain": "SaaS & Full-Stack",
+      "evidence": "Description: Premium React landing page template for high-end aesthetic clinics using React 19, Vite, and Tailwind (TypeScript)."
+    },
+    "GlosaZero": {
+      "domain": "Backend & APIs",
+      "evidence": "Description: Deterministic TISS/ANS medical billing auditor, reconciliation engine & XML appeal generator (Python)."
+    },
+    "RecuperaSimples": {
+      "domain": "Backend & APIs",
+      "evidence": "Description: Deterministic tax audit & credit recovery engine for Brazil's Simples Nacional (Python)."
+    },
+    "ContentAITech": {
+      "domain": "AI & Automation",
+      "evidence": "Description: Autonomous Dark Tech video orchestration pipeline powered by Groq, ElevenLabs, and Remotion 2.5D (TypeScript)."
+    },
+    "GitHubDriven": {
+      "domain": "AI & Automation",
+      "evidence": "Description: Automated GitHub repo analysis & documentation using Gemini AI (Python)."
+    },
+    "InboundProspect": {
+      "domain": "AI & Automation",
+      "evidence": "Description: Code-driven inbound engine: PostgreSQL metrics to AI copy, Playwright rendering & Meta Graph publishing (Python)."
+    },
+    "CustomerProspecting": {
+      "domain": "AI & Automation",
+      "evidence": "Description: B2B lead generation and domain age enrichment engine using Serper Google Places API & WHOIS (Python)."
+    },
+    "DataforgeEndToEnd": {
+      "domain": "Data Engineering",
+      "evidence": "Description: End-to-end e-commerce ELT pipeline with Apache Airflow, Great Expectations, and PostgreSQL (Python)."
+    },
+    "ETLCrypto": {
+      "domain": "Data Engineering",
+      "evidence": "Description: Modular ETL pipeline for crypto market data from CoinGecko (Python)."
+    },
+    "ProductionDualPipelineML": {
+      "domain": "Machine Learning",
+      "evidence": "Description: Dual ML pipelines for highway vehicle count forecasting (Selenium & API) (Python)."
+    },
+    "CreditDefaultClassifier": {
+      "domain": "Machine Learning",
+      "evidence": "Description: Credit default risk prediction engine using HistGradientBoosting and FastAPI (Python)."
+    },
+    "MLProjectTemplate": {
+      "domain": "Machine Learning",
+      "evidence": "Description: Modular CLI for training and predicting ML models with YAML config (Python)."
+    },
+    "EngineMotionGraphics25D": {
+      "domain": "Creative Engineering",
+      "evidence": "Description: Deterministic 2.5D cinematic engine using Remotion, React, TS, Tailwind, CSS-3D (TypeScript)."
+    },
+    "ContentLyrics": {
+      "domain": "Creative Engineering",
+      "evidence": "Description: Aesthetic TikTok lyric video pipeline using Remotion, Python alignment, and AI-generated assets (TypeScript)."
+    },
+    "MotionViewer": {
+      "domain": "Creative Engineering",
+      "evidence": "Description: OpenCV-based tracker extracting normalized easing curves for animation engines and AI pipelines (Python)."
+    },
+    "MyDesignLibrary": {
+      "domain": "Creative Engineering",
+      "evidence": "Description: UI design library with advanced WebGL shaders and visual effects."
+    },
+    "RobloxTiktok": {
+      "domain": "Creative Engineering",
+      "evidence": "Description: Roblox-TikTok live game with Node middleware & OBS overlay for interactive streaming (Luau)."
+    },
+    "FullStackBootstrapAI": {
+      "domain": "Developer Tools & Infrastructure",
+      "evidence": "Description: AI-driven full-stack starter kit for scalable micro-SaaS applications."
+    },
+    "joaosens": {
+      "domain": "Developer Tools & Infrastructure",
+      "evidence": "Description: Personal developer profile repository featuring core tech stack, metrics, and architecture."
+    }
+  }
+}
