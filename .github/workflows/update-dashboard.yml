@@ -30,6 +30,9 @@ jobs:
       - name: Collect GitHub metrics and generate SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DASHBOARD_DOMAINS: ${{ vars.DASHBOARD_DOMAINS }}
+          REPO_DOMAINS: ${{ vars.REPO_DOMAINS }}
+          FEATURED_PROJECTS: ${{ vars.FEATURED_PROJECTS }}
         run: python -m scripts.generate_dashboard
 
       - name: Commit updated dashboard assets if changed

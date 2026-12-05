@@ -19,6 +19,7 @@ from scripts.collect.licenses import extract_license_info
 from scripts.collect.repositories import collect_owned_repositories, collect_user_profile
 from scripts.processing.aggregation import aggregate_metrics
 from scripts.processing.classification import load_classifications
+from scripts.processing.config import load_dashboard_config, merge_classification_config
 from scripts.processing.models import (
     CollectionSnapshot,
     DashboardMetrics,
@@ -27,6 +28,7 @@ from scripts.processing.models import (
 )
 from scripts.processing.validation import validate_metrics, validate_snapshot, validate_svg
 from scripts.rendering.domains import render_domains
+from scripts.rendering.featured import render_featured_projects
 from scripts.rendering.freshness import render_freshness
 from scripts.rendering.languages import render_languages
 from scripts.rendering.overview import render_overview
@@ -116,6 +118,7 @@ def render_all_svgs(metrics: DashboardMetrics) -> dict[str, str]:
         "overview.svg": render_overview(metrics),
         "languages.svg": render_languages(metrics),
         "domains.svg": render_domains(metrics),
+        "featured-projects.svg": render_featured_projects(metrics),
         "freshness.svg": render_freshness(metrics),
     }
 
@@ -158,14 +161,18 @@ def publish_svgs_atomic(svgs: dict[str, str], output_dir: Path) -> None:
 
 
 def run_pipeline(
-    owner: str,
+    owner: str | None,
     output_dir: Path,
     snapshot_path: Path,
     classifications_path: Path,
     from_snapshot: bool = False,
     token: str | None = None,
+    env_file: Path | None = Path(".env"),
 ) -> DashboardMetrics:
     """Execute end-to-end dashboard generation with validation and atomic publishing."""
+    config = load_dashboard_config(env_file)
+    resolved_owner = owner or config.owner
+
     if from_snapshot:
         logger.info("Loading repository snapshot from %s", snapshot_path)
         raw_snapshot = json.loads(snapshot_path.read_text(encoding="utf-8"))
@@ -173,15 +180,20 @@ def run_pipeline(
     else:
         resolved_token = token if token is not None else os.environ.get("GITHUB_TOKEN")
         client = GitHubClient(token=resolved_token)
-        snapshot = collect_snapshot(owner, client)
+        snapshot = collect_snapshot(resolved_owner, client)
 
     validate_snapshot(snapshot)
 
-    domain_order, overrides = load_classifications(classifications_path)
+    base_domains, base_overrides = load_classifications(classifications_path)
+    domain_order, overrides, strict_domains = merge_classification_config(
+        base_domains, base_overrides, config
+    )
     metrics = aggregate_metrics(
         snapshot,
         domain_order=domain_order,
         classification_overrides=overrides,
+        featured_priority=config.featured_projects,
+        strict_domains=strict_domains,
     )
     validate_metrics(metrics)
 
@@ -203,7 +215,7 @@ def run_pipeline(
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Generate JOAOSENS GitHub Profile SVG Dashboard.")
-    parser.add_argument("--owner", default="joaosens", help="Target GitHub username.")
+    parser.add_argument("--owner", default=None, help="Target GitHub username (defaults to GITHUB_OWNER or joaosens).")
     parser.add_argument(
         "--output-dir",
         type=Path,
@@ -223,6 +235,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Path to domain classifications JSON.",
     )
     parser.add_argument(
+        "--env-file",
+        type=Path,
+        default=Path(".env"),
+        help="Optional path to .env file for featured projects and domain overrides.",
+    )
+    parser.add_argument(
         "--from-snapshot",
         action="store_true",
         help="Render dashboard from existing snapshot JSON without calling GitHub API.",
@@ -240,6 +258,7 @@ def main(argv: list[str] | None = None) -> int:
             snapshot_path=args.snapshot_path,
             classifications_path=args.classifications_path,
             from_snapshot=args.from_snapshot,
+            env_file=args.env_file,
         )
         return 0
     except Exception as exc:

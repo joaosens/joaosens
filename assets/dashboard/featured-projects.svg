@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="610" viewBox="0 0 880 610" role="img" aria-label="Featured Projects">
+  <title>Featured Projects</title>
+  <desc>Featured engineering repositories for joaosens.</desc>
+  <defs><pattern id="tech-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#141418" stroke-width="1"/></pattern></defs>
+  <rect x="0.5" y="0.5" width="879" height="609" rx="10" fill="#09090B" stroke="#27272A" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="608" rx="10" fill="url(#tech-grid)" opacity="0.65"/>
+  <g id="section-header-04">
+    <rect x="24" y="24" width="28" height="20" rx="4" fill="#161124" stroke="#3B276B" stroke-width="1"/>
+    <text x="38" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#A78BFA">04</text>
+    <text x="62" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA" letter-spacing="0.9">FEATURED PROJECTS</text>
+    <text x="856" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#71717A" letter-spacing="0.8">7 PROJECTS</text>
+    <text x="24" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">Selected engineering systems sourced directly from repository metadata</text>
+    <line x1="24" y1="74" x2="856" y2="74" stroke="#1E1E22" stroke-width="1"/>
+  </g>
+  <g>
+    <rect x="24" y="92" width="832" height="62" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="25" y="102" width="3" height="42" rx="1.5" fill="#8B5CF6"/>
+    <text x="40" y="117" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#71717A">01</text>
+    <text x="66" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">GlosaZero</text>
+    <g><rect x="249" y="103" width="109" height="20" rx="4" fill="#161124" stroke="#3B276B" stroke-width="1"/><text x="303.5" y="116.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#A78BFA">Backend &amp; APIs</text></g>
+    <circle cx="691" cy="113" r="4" fill="#8B5CF6"/>
+    <text x="701" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">Python</text>
+    <text x="838" y="117" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FAFAFA">★ 0</text>
+    <text x="66" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">Deterministic TISS/ANS medical billing auditor, reconciliation engine &amp; XML appeal generator.</text>
+  </g>
+  <g>
+    <rect x="24" y="164" width="832" height="62" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="25" y="174" width="3" height="42" rx="1.5" fill="#8B5CF6"/>
+    <text x="40" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#71717A">02</text>
+    <text x="66" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">OrcaExato</text>
+    <g><rect x="249" y="175" width="128" height="20" rx="4" fill="#161124" stroke="#3B276B" stroke-width="1"/><text x="313.0" y="188.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#A78BFA">SaaS &amp; Full-Stack</text></g>
+    <circle cx="691" cy="185" r="4" fill="#3B82F6"/>
+    <text x="701" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">TypeScript</text>
+    <text x="838" y="189" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FAFAFA">★ 0</text>
+    <text x="66" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">Deterministic CPQ engine for custom furniture with margin guard, 2D cutting plans, and Pix payments.</text>
+  </g>
+  <g>
+    <rect x="24" y="236" width="832" height="62" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="25" y="246" width="3" height="42" rx="1.5" fill="#8B5CF6"/>
+    <text x="40" y="261" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#71717A">03</text>
+    <text x="66" y="261" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">DocCerto</text>
+    <g><rect x="249" y="247" width="128" height="20" rx="4" fill="#161124" stroke="#3B276B" stroke-width="1"/><text x="313.0" y="260.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#A78BFA">SaaS &amp; Full-Stack</text></g>
+    <circle cx="691" cy="257" r="4" fill="#3B82F6"/>
+    <text x="701" y="261" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">TypeScript</text>
+    <text x="838" y="261" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FAFAFA">★ 0</text>
+    <text x="66" y="283" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">DocCerto: B2B portal for automated document collection, validation, and compliance.</text>
+  </g>
+  <g>
+    <rect x="24" y="308" width="832" height="62" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="25" y="318" width="3" height="42" rx="1.5" fill="#8B5CF6"/>
+    <text x="40" y="333" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#71717A">04</text>
+    <text x="66" y="333" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">RecuperaSimples</text>
+    <g><rect x="249" y="319" width="109" height="20" rx="4" fill="#161124" stroke="#3B276B" stroke-width="1"/><text x="303.5" y="332.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#A78BFA">Backend &amp; APIs</text></g>
+    <circle cx="691" cy="329" r="4" fill="#8B5CF6"/>
+    <text x="701" y="333" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">Python</text>
+    <text x="838" y="333" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FAFAFA">★ 0</text>
+    <text x="66" y="355" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">Deterministic tax audit &amp; credit recovery engine for Brazil&#x27;s Simples Nacional.</text>
+  </g>
+  <g>
+    <rect x="24" y="380" width="832" height="62" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="25" y="390" width="3" height="42" rx="1.5" fill="#8B5CF6"/>
+    <text x="40" y="405" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#71717A">05</text>
+    <text x="66" y="405" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">AthleticSystem</text>
+    <g><rect x="249" y="391" width="128" height="20" rx="4" fill="#161124" stroke="#3B276B" stroke-width="1"/><text x="313.0" y="404.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#A78BFA">SaaS &amp; Full-Stack</text></g>
+    <circle cx="691" cy="401" r="4" fill="#3B82F6"/>
+    <text x="701" y="405" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">TypeScript</text>
+    <text x="838" y="405" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FAFAFA">★ 1</text>
+    <text x="66" y="427" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">Deterministic athletic performance tracking &amp; gamified physiological telemetry platform.</text>
+  </g>
+  <g>
+    <rect x="24" y="452" width="832" height="62" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="25" y="462" width="3" height="42" rx="1.5" fill="#8B5CF6"/>
+    <text x="40" y="477" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#71717A">06</text>
+    <text x="66" y="477" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">ContentAITech</text>
+    <g><rect x="249" y="463" width="115" height="20" rx="4" fill="#161124" stroke="#3B276B" stroke-width="1"/><text x="306.5" y="476.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#A78BFA">AI &amp; Automation</text></g>
+    <circle cx="691" cy="473" r="4" fill="#3B82F6"/>
+    <text x="701" y="477" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">TypeScript</text>
+    <text x="838" y="477" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FAFAFA">★ 1</text>
+    <text x="66" y="499" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">Autonomous Dark Tech video orchestration pipeline powered by Groq, ElevenLabs, and Remotion 2.5D.</text>
+  </g>
+  <g>
+    <rect x="24" y="524" width="832" height="62" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="25" y="534" width="3" height="42" rx="1.5" fill="#8B5CF6"/>
+    <text x="40" y="549" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#71717A">07</text>
+    <text x="66" y="549" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FAFAFA">DataforgeEndToEnd</text>
+    <g><rect x="249" y="535" width="122" height="20" rx="4" fill="#161124" stroke="#3B276B" stroke-width="1"/><text x="310.0" y="548.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#A78BFA">Data Engineering</text></g>
+    <circle cx="691" cy="545" r="4" fill="#8B5CF6"/>
+    <text x="701" y="549" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">Python</text>
+    <text x="838" y="549" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#FAFAFA">★ 1</text>
+    <text x="66" y="571" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#A1A1AA">End-to-end e-commerce ELT pipeline with Apache Airflow, Great Expectations, and PostgreSQL.</text>
+  </g>
+</svg>

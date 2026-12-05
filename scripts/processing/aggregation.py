@@ -175,14 +175,24 @@ def _aggregate_domains(
     eligible: list[RepositoryRecord],
     domain_order: list[str],
     overrides: dict[str, dict[str, str]],
+    strict_domains: bool = False,
+    featured_priority: list[str] | None = None,
 ) -> tuple[list[DomainStat], int, dict[str, str | None]]:
     eligible_count = len(eligible)
     domain_repos: dict[str, list[RepositoryRecord]] = defaultdict(list)
     repo_domain_map: dict[str, str | None] = {}
     unclassified = 0
 
+    canonical_by_lower = {d.lower(): d for d in domain_order}
+    featured_rank = {name.lower(): idx for idx, name in enumerate(featured_priority or FEATURED_PRIORITY)}
+
     for repo in eligible:
         domain, _ = classify_repository(repo, overrides)
+        if domain is not None and domain.lower() in canonical_by_lower:
+            domain = canonical_by_lower[domain.lower()]
+        elif strict_domains and domain is not None:
+            domain = None
+
         repo_domain_map[repo.name] = domain
         if domain is None:
             unclassified += 1
@@ -190,16 +200,23 @@ def _aggregate_domains(
             domain_repos[domain].append(repo)
 
     all_domains = list(domain_order)
-    for extra in sorted(domain_repos.keys()):
-        if extra not in all_domains:
-            all_domains.append(extra)
+    if not strict_domains:
+        for extra in sorted(domain_repos.keys()):
+            if extra not in all_domains:
+                all_domains.append(extra)
 
     index_map = {name: idx for idx, name in enumerate(all_domains)}
     stats: list[DomainStat] = []
     for domain in all_domains:
         repos_in_domain = sorted(
             domain_repos.get(domain, []),
-            key=lambda r: (-r.stars, -r.forks, r.name.lower()),
+            key=lambda r: (
+                0 if r.name.lower() in featured_rank else 1,
+                featured_rank.get(r.name.lower(), 9999),
+                -r.stars,
+                -r.forks,
+                r.name.lower(),
+            ),
         )
         count = len(repos_in_domain)
         pct = (count / eligible_count * 100.0) if eligible_count > 0 else 0.0
@@ -221,7 +238,7 @@ def _build_featured_projects(
     repo_domain_map: dict[str, str | None],
     priority_names: list[str] | None = None,
 ) -> list[FeaturedProject]:
-    priority = priority_names or FEATURED_PRIORITY
+    priority = priority_names if priority_names is not None else FEATURED_PRIORITY
     by_name_lower = {repo.name.lower(): repo for repo in eligible}
     featured: list[FeaturedProject] = []
 
@@ -249,6 +266,8 @@ def aggregate_metrics(
     snapshot: CollectionSnapshot,
     domain_order: list[str] | None = None,
     classification_overrides: dict[str, dict[str, str]] | None = None,
+    featured_priority: list[str] | None = None,
+    strict_domains: bool = False,
 ) -> DashboardMetrics:
     """Aggregate normalized repository snapshot into deterministic DashboardMetrics."""
     owner_lower = snapshot.owner.lower()
@@ -280,8 +299,10 @@ def aggregate_metrics(
 
     domains, unclassified_count, repo_domain_map = _aggregate_domains(
         eligible,
-        domain_order or DEFAULT_DOMAINS,
+        domain_order if domain_order is not None else DEFAULT_DOMAINS,
         classification_overrides or {},
+        strict_domains=strict_domains,
+        featured_priority=featured_priority,
     )
 
     ranked = sorted(
@@ -303,7 +324,7 @@ def aggregate_metrics(
         for repo in ranked[:6]
     ]
 
-    featured = _build_featured_projects(eligible, repo_domain_map)
+    featured = _build_featured_projects(eligible, repo_domain_map, priority_names=featured_priority)
 
     return DashboardMetrics(
         owner=snapshot.owner,

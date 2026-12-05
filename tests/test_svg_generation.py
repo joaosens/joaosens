@@ -65,6 +65,7 @@ def test_all_svgs_render_valid_xml_without_external_dependencies() -> None:
         "overview.svg",
         "languages.svg",
         "domains.svg",
+        "featured-projects.svg",
         "freshness.svg",
     }
 

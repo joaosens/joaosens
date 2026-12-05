@@ -31,7 +31,7 @@ def render_featured_projects(metrics: DashboardMetrics) -> str:
     height = start_y + max(1, len(projects)) * row_h + max(0, len(projects) - 1) * gap_y + 24
 
     header = draw_section_header(
-        "06",
+        "04",
         "FEATURED PROJECTS",
         "Selected engineering systems sourced directly from repository metadata",
         right_label=f"{len(projects)} PROJECTS",

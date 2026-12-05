@@ -42,6 +42,10 @@ Currently focused on building robust software products, AI-driven systems, and e
 
 <br />
 
+<img src="./assets/dashboard/featured-projects.svg" alt="Featured Projects" width="880" />
+
+<br />
+
 <img src="./assets/dashboard/freshness.svg" alt="Data Freshness" width="880" />
 
 </div>
