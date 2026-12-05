@@ -22,7 +22,17 @@ My engineering approach prioritizes clear boundaries, deterministic business log
 
 **Core Technologies**
 
-`Python` · `TypeScript` · `React` · `Next.js` · `FastAPI` · `PostgreSQL` · `Redis` · `Docker` · `Node.js` · `Machine Learning` · `LLM Integration`
+![Python](https://img.shields.io/badge/Python-111114?style=for-the-badge&logo=python&logoColor=8B5CF6)
+![TypeScript](https://img.shields.io/badge/TypeScript-111114?style=for-the-badge&logo=typescript&logoColor=3B82F6)
+![React](https://img.shields.io/badge/React-111114?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111114?style=for-the-badge&logo=nextdotjs&logoColor=FAFAFA)
+![FastAPI](https://img.shields.io/badge/FastAPI-111114?style=for-the-badge&logo=fastapi&logoColor=10B981)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111114?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
+![Redis](https://img.shields.io/badge/Redis-111114?style=for-the-badge&logo=redis&logoColor=EF4444)
+![Docker](https://img.shields.io/badge/Docker-111114?style=for-the-badge&logo=docker&logoColor=38BDF8)
+![Node.js](https://img.shields.io/badge/Node.js-111114?style=for-the-badge&logo=nodedotjs&logoColor=22C55E)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-111114?style=for-the-badge&logo=scikitlearn&logoColor=F59E0B)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-111114?style=for-the-badge&logo=openai&logoColor=A78BFA)
 
 Currently focused on building robust software products, AI-driven systems, and engineering solutions with real-world applications.
 
