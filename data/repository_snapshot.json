@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "collected_at_utc": "2026-12-05T15:00:34Z",
+  "collected_at_utc": "2026-12-06T15:00:45Z",
   "owner": "joaosens",
   "data_source": "GitHub REST API",
   "authenticated": true,
@@ -11,9 +11,9 @@
     "company": "SensLabs",
     "location": "Curitiba Paraná",
     "blog": "senslabs.com.br",
-    "public_repos": 27,
+    "public_repos": 29,
     "followers": 19,
-    "following": 13,
+    "following": 14,
     "html_url": "https://github.com/joaosens"
   },
   "inclusion_policy": {
@@ -24,6 +24,71 @@
     "description": "Includes repositories owned by the target account. Excludes forks from original-project metrics. Preserves archived repositories in inventory and identifies them separately. Excludes third-party repositories."
   },
   "repositories": [
+    {
+      "name": "KineticsAbstractsEngine",
+      "full_name": "joaosens/KineticsAbstractsEngine",
+      "owner_login": "joaosens",
+      "description": null,
+      "primary_language": "TypeScript",
+      "languages": {
+        "TypeScript": 56830,
+        "Python": 9012,
+        "HTML": 1477
+      },
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license_spdx": null,
+      "license_name": null,
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-12-06T06:44:16Z",
+      "updated_at": "2026-12-06T07:41:39Z",
+      "pushed_at": "2026-12-06T07:41:35Z",
+      "topics": [],
+      "default_branch": "main",
+      "html_url": "https://github.com/joaosens/KineticsAbstractsEngine",
+      "contributors": [
+        "joaosens"
+      ],
+      "contributors_status": null,
+      "collaborators": null,
+      "collaborators_status": "http_403"
+    },
+    {
+      "name": "CyberneticAnimationsEngine",
+      "full_name": "joaosens/CyberneticAnimationsEngine",
+      "owner_login": "joaosens",
+      "description": null,
+      "primary_language": "TypeScript",
+      "languages": {
+        "TypeScript": 256422,
+        "CSS": 25489,
+        "Python": 22019,
+        "HTML": 1528
+      },
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license_spdx": null,
+      "license_name": null,
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-12-06T06:36:39Z",
+      "updated_at": "2026-12-06T07:02:47Z",
+      "pushed_at": "2026-12-06T07:02:42Z",
+      "topics": [],
+      "default_branch": "main",
+      "html_url": "https://github.com/joaosens/CyberneticAnimationsEngine",
+      "contributors": [
+        "joaosens"
+      ],
+      "contributors_status": null,
+      "collaborators": null,
+      "collaborators_status": "http_403"
+    },
     {
       "name": "joaosens",
       "full_name": "joaosens/joaosens",
@@ -43,12 +108,13 @@
       "archived": false,
       "created_at": "2026-05-02T05:02:42Z",
       "updated_at": "2026-12-05T00:23:02Z",
-      "pushed_at": "2026-12-05T00:47:31Z",
+      "pushed_at": "2026-12-06T02:35:12Z",
       "topics": [],
       "default_branch": "main",
       "html_url": "https://github.com/joaosens/joaosens",
       "contributors": [
-        "joaosens"
+        "joaosens",
+        "github-actions[bot]"
       ],
       "contributors_status": null,
       "collaborators": [

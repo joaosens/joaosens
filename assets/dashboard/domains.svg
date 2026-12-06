@@ -15,57 +15,57 @@
   <g>
     <rect x="24" y="92" width="408" height="64" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
     <text x="40" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">SaaS &amp; Full-Stack</text>
-    <text x="416" y="114" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">5 <tspan fill="#71717A" font-weight="400">(20.8%)</tspan></text>
+    <text x="416" y="114" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">5 <tspan fill="#71717A" font-weight="400">(19.2%)</tspan></text>
     <g><rect x="40" y="123" width="376" height="5" rx="2.5" fill="#1F1F24"/><rect x="40" y="123" width="376.0" height="5" rx="2.5" fill="#8B5CF6"/></g>
     <text x="40" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#71717A">OrcaExato · DocCerto · AthleticSystem</text>
   </g>
   <g>
     <rect x="448" y="92" width="408" height="64" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
     <text x="464" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">Creative Engineering</text>
-    <text x="840" y="114" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">5 <tspan fill="#71717A" font-weight="400">(20.8%)</tspan></text>
+    <text x="840" y="114" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">5 <tspan fill="#71717A" font-weight="400">(19.2%)</tspan></text>
     <g><rect x="464" y="123" width="376" height="5" rx="2.5" fill="#1F1F24"/><rect x="464" y="123" width="376.0" height="5" rx="2.5" fill="#8B5CF6"/></g>
     <text x="464" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#71717A">ContentLyrics · EngineMotionGraphics25D · RobloxTiktok</text>
   </g>
   <g>
     <rect x="24" y="168" width="408" height="64" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
     <text x="40" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">AI &amp; Automation</text>
-    <text x="416" y="190" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">4 <tspan fill="#71717A" font-weight="400">(16.7%)</tspan></text>
+    <text x="416" y="190" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">4 <tspan fill="#71717A" font-weight="400">(15.4%)</tspan></text>
     <g><rect x="40" y="199" width="376" height="5" rx="2.5" fill="#1F1F24"/><rect x="40" y="199" width="300.8" height="5" rx="2.5" fill="#8B5CF6"/></g>
     <text x="40" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#71717A">ContentAITech · CustomerProspecting · GitHubDriven</text>
   </g>
   <g>
     <rect x="448" y="168" width="408" height="64" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
     <text x="464" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">Machine Learning</text>
-    <text x="840" y="190" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">3 <tspan fill="#71717A" font-weight="400">(12.5%)</tspan></text>
+    <text x="840" y="190" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">3 <tspan fill="#71717A" font-weight="400">(11.5%)</tspan></text>
     <g><rect x="464" y="199" width="376" height="5" rx="2.5" fill="#1F1F24"/><rect x="464" y="199" width="225.6" height="5" rx="2.5" fill="#8B5CF6"/></g>
     <text x="464" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#71717A">CreditDefaultClassifier · ProductionDualPipelineML…</text>
   </g>
   <g>
     <rect x="24" y="244" width="408" height="64" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
     <text x="40" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">Backend &amp; APIs</text>
-    <text x="416" y="266" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">2 <tspan fill="#71717A" font-weight="400">(8.3%)</tspan></text>
+    <text x="416" y="266" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">2 <tspan fill="#71717A" font-weight="400">(7.7%)</tspan></text>
     <g><rect x="40" y="275" width="376" height="5" rx="2.5" fill="#1F1F24"/><rect x="40" y="275" width="150.4" height="5" rx="2.5" fill="#8B5CF6"/></g>
     <text x="40" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#71717A">GlosaZero · RecuperaSimples</text>
   </g>
   <g>
     <rect x="448" y="244" width="408" height="64" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
     <text x="464" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">Data Engineering</text>
-    <text x="840" y="266" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">2 <tspan fill="#71717A" font-weight="400">(8.3%)</tspan></text>
+    <text x="840" y="266" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">2 <tspan fill="#71717A" font-weight="400">(7.7%)</tspan></text>
     <g><rect x="464" y="275" width="376" height="5" rx="2.5" fill="#1F1F24"/><rect x="464" y="275" width="150.4" height="5" rx="2.5" fill="#8B5CF6"/></g>
     <text x="464" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#71717A">DataforgeEndToEnd · ETLCrypto</text>
   </g>
   <g>
     <rect x="24" y="320" width="408" height="64" rx="6" fill="#111114" stroke="#27272A" stroke-width="1"/>
     <text x="40" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">Developer Tools &amp; Infrastructure</text>
-    <text x="416" y="342" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">2 <tspan fill="#71717A" font-weight="400">(8.3%)</tspan></text>
+    <text x="416" y="342" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">2 <tspan fill="#71717A" font-weight="400">(7.7%)</tspan></text>
     <g><rect x="40" y="351" width="376" height="5" rx="2.5" fill="#1F1F24"/><rect x="40" y="351" width="150.4" height="5" rx="2.5" fill="#8B5CF6"/></g>
     <text x="40" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#71717A">FullStackBootstrapAI · joaosens</text>
   </g>
   <g>
     <rect x="448" y="320" width="408" height="64" rx="6" fill="#09090B" stroke="#1E1E22" stroke-width="1"/>
     <text x="464" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#A1A1AA">Unclassified (No Metadata)</text>
-    <text x="840" y="342" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">1 <tspan fill="#71717A" font-weight="400">(4.2%)</tspan></text>
-    <g><rect x="464" y="351" width="376" height="5" rx="2.5" fill="#1F1F24"/><rect x="464" y="351" width="75.2" height="5" rx="2.5" fill="#52525B"/></g>
+    <text x="840" y="342" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">3 <tspan fill="#71717A" font-weight="400">(11.5%)</tspan></text>
+    <g><rect x="464" y="351" width="376" height="5" rx="2.5" fill="#1F1F24"/><rect x="464" y="351" width="225.6" height="5" rx="2.5" fill="#52525B"/></g>
     <text x="464" y="372" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#71717A">Insufficient metadata evidence</text>
   </g>
 </svg>
