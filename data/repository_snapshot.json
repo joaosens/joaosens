@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "collected_at_utc": "2026-12-06T15:00:45Z",
+  "collected_at_utc": "2026-12-07T18:06:49Z",
   "owner": "joaosens",
   "data_source": "GitHub REST API",
   "authenticated": true,
@@ -24,6 +24,101 @@
     "description": "Includes repositories owned by the target account. Excludes forks from original-project metrics. Preserves archived repositories in inventory and identifies them separately. Excludes third-party repositories."
   },
   "repositories": [
+    {
+      "name": "ContentLyrics",
+      "full_name": "joaosens/ContentLyrics",
+      "owner_login": "joaosens",
+      "description": "Aesthetic TikTok lyric video pipeline using Remotion, Python alignment, and AI‑generated assets.",
+      "primary_language": "TypeScript",
+      "languages": {
+        "TypeScript": 69537,
+        "Python": 65030,
+        "JavaScript": 2051
+      },
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license_spdx": null,
+      "license_name": null,
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-12-01T03:13:38Z",
+      "updated_at": "2026-12-06T17:50:34Z",
+      "pushed_at": "2026-12-04T18:04:31Z",
+      "topics": [],
+      "default_branch": "main",
+      "html_url": "https://github.com/joaosens/ContentLyrics",
+      "contributors": [
+        "joaosens"
+      ],
+      "contributors_status": null,
+      "collaborators": null,
+      "collaborators_status": "http_403"
+    },
+    {
+      "name": "ContentAITech",
+      "full_name": "joaosens/ContentAITech",
+      "owner_login": "joaosens",
+      "description": "Autonomous Dark Tech video orchestration pipeline powered by Groq, ElevenLabs, and Remotion 2.5D.",
+      "primary_language": "TypeScript",
+      "languages": {
+        "TypeScript": 122387,
+        "Python": 5434
+      },
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license_spdx": null,
+      "license_name": null,
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-12-02T22:12:39Z",
+      "updated_at": "2026-12-06T17:50:28Z",
+      "pushed_at": "2026-12-04T18:09:57Z",
+      "topics": [],
+      "default_branch": "main",
+      "html_url": "https://github.com/joaosens/ContentAITech",
+      "contributors": [
+        "joaosens"
+      ],
+      "contributors_status": null,
+      "collaborators": null,
+      "collaborators_status": "http_403"
+    },
+    {
+      "name": "EngineMotionGraphics25D",
+      "full_name": "joaosens/EngineMotionGraphics25D",
+      "owner_login": "joaosens",
+      "description": "Deterministic 2.5D cinematic engine using Remotion, React, TS, Tailwind, CSS‑3D.",
+      "primary_language": "TypeScript",
+      "languages": {
+        "TypeScript": 285370,
+        "JavaScript": 9569,
+        "CSS": 484
+      },
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license_spdx": null,
+      "license_name": null,
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-12-03T18:13:35Z",
+      "updated_at": "2026-12-06T17:50:24Z",
+      "pushed_at": "2026-12-04T18:19:30Z",
+      "topics": [],
+      "default_branch": "main",
+      "html_url": "https://github.com/joaosens/EngineMotionGraphics25D",
+      "contributors": [
+        "joaosens"
+      ],
+      "contributors_status": null,
+      "collaborators": null,
+      "collaborators_status": "http_403"
+    },
     {
       "name": "KineticsAbstractsEngine",
       "full_name": "joaosens/KineticsAbstractsEngine",
@@ -108,7 +203,7 @@
       "archived": false,
       "created_at": "2026-05-02T05:02:42Z",
       "updated_at": "2026-12-05T00:23:02Z",
-      "pushed_at": "2026-12-06T02:35:12Z",
+      "pushed_at": "2026-12-06T15:00:47Z",
       "topics": [],
       "default_branch": "main",
       "html_url": "https://github.com/joaosens/joaosens",
@@ -259,7 +354,7 @@
         "Makefile": 635
       },
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "open_issues": 0,
       "license_spdx": null,
       "license_name": null,
@@ -373,38 +468,6 @@
       "collaborators_status": "http_403"
     },
     {
-      "name": "EngineMotionGraphics25D",
-      "full_name": "joaosens/EngineMotionGraphics25D",
-      "owner_login": "joaosens",
-      "description": "Deterministic 2.5D cinematic engine using Remotion, React, TS, Tailwind, CSS‑3D.",
-      "primary_language": "TypeScript",
-      "languages": {
-        "TypeScript": 285370,
-        "JavaScript": 9569,
-        "CSS": 484
-      },
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 0,
-      "license_spdx": null,
-      "license_name": null,
-      "visibility": "public",
-      "fork": false,
-      "archived": false,
-      "created_at": "2026-12-03T18:13:35Z",
-      "updated_at": "2026-12-04T19:33:26Z",
-      "pushed_at": "2026-12-04T18:19:30Z",
-      "topics": [],
-      "default_branch": "main",
-      "html_url": "https://github.com/joaosens/EngineMotionGraphics25D",
-      "contributors": [
-        "joaosens"
-      ],
-      "contributors_status": null,
-      "collaborators": null,
-      "collaborators_status": "http_403"
-    },
-    {
       "name": "CustomerProspecting",
       "full_name": "joaosens/CustomerProspecting",
       "owner_login": "joaosens",
@@ -427,37 +490,6 @@
       "topics": [],
       "default_branch": "main",
       "html_url": "https://github.com/joaosens/CustomerProspecting",
-      "contributors": [
-        "joaosens"
-      ],
-      "contributors_status": null,
-      "collaborators": null,
-      "collaborators_status": "http_403"
-    },
-    {
-      "name": "ContentAITech",
-      "full_name": "joaosens/ContentAITech",
-      "owner_login": "joaosens",
-      "description": "Autonomous Dark Tech video orchestration pipeline powered by Groq, ElevenLabs, and Remotion 2.5D.",
-      "primary_language": "TypeScript",
-      "languages": {
-        "TypeScript": 122387,
-        "Python": 5434
-      },
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 0,
-      "license_spdx": null,
-      "license_name": null,
-      "visibility": "public",
-      "fork": false,
-      "archived": false,
-      "created_at": "2026-12-02T22:12:39Z",
-      "updated_at": "2026-12-04T19:33:00Z",
-      "pushed_at": "2026-12-04T18:09:57Z",
-      "topics": [],
-      "default_branch": "main",
-      "html_url": "https://github.com/joaosens/ContentAITech",
       "contributors": [
         "joaosens"
       ],
@@ -492,38 +524,6 @@
       "topics": [],
       "default_branch": "main",
       "html_url": "https://github.com/joaosens/AthleticSystem",
-      "contributors": [
-        "joaosens"
-      ],
-      "contributors_status": null,
-      "collaborators": null,
-      "collaborators_status": "http_403"
-    },
-    {
-      "name": "ContentLyrics",
-      "full_name": "joaosens/ContentLyrics",
-      "owner_login": "joaosens",
-      "description": "Aesthetic TikTok lyric video pipeline using Remotion, Python alignment, and AI‑generated assets.",
-      "primary_language": "TypeScript",
-      "languages": {
-        "TypeScript": 69537,
-        "Python": 65030,
-        "JavaScript": 2051
-      },
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 0,
-      "license_spdx": null,
-      "license_name": null,
-      "visibility": "public",
-      "fork": false,
-      "archived": false,
-      "created_at": "2026-12-01T03:13:38Z",
-      "updated_at": "2026-12-04T19:32:25Z",
-      "pushed_at": "2026-12-04T18:04:31Z",
-      "topics": [],
-      "default_branch": "main",
-      "html_url": "https://github.com/joaosens/ContentLyrics",
       "contributors": [
         "joaosens"
       ],
