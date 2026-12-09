@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "collected_at_utc": "2026-12-08T17:32:32Z",
+  "collected_at_utc": "2026-12-09T19:50:20Z",
   "owner": "joaosens",
   "data_source": "GitHub REST API",
   "authenticated": true,
@@ -11,7 +11,7 @@
     "company": "SensLabs",
     "location": "Curitiba Paraná",
     "blog": "senslabs.com.br",
-    "public_repos": 29,
+    "public_repos": 31,
     "followers": 19,
     "following": 14,
     "html_url": "https://github.com/joaosens"
@@ -24,6 +24,68 @@
     "description": "Includes repositories owned by the target account. Excludes forks from original-project metrics. Preserves archived repositories in inventory and identifies them separately. Excludes third-party repositories."
   },
   "repositories": [
+    {
+      "name": "CurriculumDriven",
+      "full_name": "joaosens/CurriculumDriven",
+      "owner_login": "joaosens",
+      "description": null,
+      "primary_language": "Python",
+      "languages": {
+        "Python": 145577,
+        "Jinja": 8220,
+        "Dockerfile": 739,
+        "TypeScript": 550,
+        "Mako": 505
+      },
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-12-09T04:05:23Z",
+      "updated_at": "2026-12-09T04:16:35Z",
+      "pushed_at": "2026-12-09T05:14:46Z",
+      "topics": [],
+      "default_branch": "main",
+      "html_url": "https://github.com/joaosens/CurriculumDriven",
+      "contributors": [
+        "joaosens"
+      ],
+      "contributors_status": null,
+      "collaborators": null,
+      "collaborators_status": "http_403"
+    },
+    {
+      "name": "CinematicScrolltellingPortfolio",
+      "full_name": "joaosens/CinematicScrolltellingPortfolio",
+      "owner_login": "joaosens",
+      "description": "Este projeto reimagina o portfólio tradicional como uma jornada narrativa em formato de HQ (História em Quadrinhos), inspirada na direção de arte de Vinland Saga.",
+      "primary_language": null,
+      "languages": {},
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license_spdx": null,
+      "license_name": null,
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-12-09T00:38:36Z",
+      "updated_at": "2026-12-09T00:38:38Z",
+      "pushed_at": "2026-12-09T00:42:07Z",
+      "topics": [],
+      "default_branch": "main",
+      "html_url": "https://github.com/joaosens/CinematicScrolltellingPortfolio",
+      "contributors": [
+        "joaosens"
+      ],
+      "contributors_status": null,
+      "collaborators": null,
+      "collaborators_status": "http_403"
+    },
     {
       "name": "ContentLyrics",
       "full_name": "joaosens/ContentLyrics",
@@ -203,7 +265,7 @@
       "archived": false,
       "created_at": "2026-05-02T05:02:42Z",
       "updated_at": "2026-12-05T00:23:02Z",
-      "pushed_at": "2026-12-07T18:06:51Z",
+      "pushed_at": "2026-12-08T17:32:33Z",
       "topics": [],
       "default_branch": "main",
       "html_url": "https://github.com/joaosens/joaosens",
@@ -236,7 +298,7 @@
       "archived": false,
       "created_at": "2026-12-04T22:20:09Z",
       "updated_at": "2026-12-04T22:39:52Z",
-      "pushed_at": "2026-12-08T03:50:07Z",
+      "pushed_at": "2026-12-09T01:00:47Z",
       "topics": [],
       "default_branch": "main",
       "html_url": "https://github.com/joaosens/LinkedinDriven",
