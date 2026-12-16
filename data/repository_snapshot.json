@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "collected_at_utc": "2026-12-15T00:09:35Z",
+  "collected_at_utc": "2026-12-16T01:48:52Z",
   "owner": "joaosens",
   "data_source": "GitHub REST API",
   "authenticated": true,
@@ -31,9 +31,9 @@
       "description": "Este projeto reimagina o portfólio tradicional como uma jornada narrativa em formato de HQ (História em Quadrinhos), inspirada na direção de arte de Vinland Saga.",
       "primary_language": "JavaScript",
       "languages": {
-        "JavaScript": 229731,
-        "CSS": 43070,
-        "HTML": 38054
+        "JavaScript": 289022,
+        "CSS": 55628,
+        "HTML": 53784
       },
       "stars": 1,
       "forks": 0,
@@ -45,7 +45,7 @@
       "archived": false,
       "created_at": "2026-12-09T00:38:36Z",
       "updated_at": "2026-12-13T08:05:17Z",
-      "pushed_at": "2026-12-13T06:50:57Z",
+      "pushed_at": "2026-12-15T09:15:57Z",
       "topics": [],
       "default_branch": "main",
       "html_url": "https://github.com/joaosens/CinematicScrolltellingPortfolio",
@@ -269,7 +269,7 @@
       "archived": false,
       "created_at": "2026-05-02T05:02:42Z",
       "updated_at": "2026-12-05T00:23:02Z",
-      "pushed_at": "2026-12-13T20:44:36Z",
+      "pushed_at": "2026-12-15T00:09:36Z",
       "topics": [],
       "default_branch": "main",
       "html_url": "https://github.com/joaosens/joaosens",
