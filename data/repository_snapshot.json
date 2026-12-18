@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "collected_at_utc": "2026-12-17T12:13:46Z",
+  "collected_at_utc": "2026-12-18T11:52:15Z",
   "owner": "joaosens",
   "data_source": "GitHub REST API",
   "authenticated": true,
@@ -12,7 +12,7 @@
     "location": "Curitiba Paraná",
     "blog": "senslabs.com.br",
     "public_repos": 31,
-    "followers": 19,
+    "followers": 20,
     "following": 14,
     "html_url": "https://github.com/joaosens"
   },
@@ -24,6 +24,40 @@
     "description": "Includes repositories owned by the target account. Excludes forks from original-project metrics. Preserves archived repositories in inventory and identifies them separately. Excludes third-party repositories."
   },
   "repositories": [
+    {
+      "name": "RobloxTiktok",
+      "full_name": "joaosens/RobloxTiktok",
+      "owner_login": "joaosens",
+      "description": "Roblox‑TikTok live game with Node middleware & OBS overlay for interactive streaming",
+      "primary_language": "Luau",
+      "languages": {
+        "Luau": 182886,
+        "TypeScript": 94385,
+        "Python": 1735,
+        "CSS": 1442,
+        "HTML": 774
+      },
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "license_spdx": null,
+      "license_name": null,
+      "visibility": "public",
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-11-27T20:11:47Z",
+      "updated_at": "2026-12-17T16:15:46Z",
+      "pushed_at": "2026-12-04T18:56:22Z",
+      "topics": [],
+      "default_branch": "main",
+      "html_url": "https://github.com/joaosens/RobloxTiktok",
+      "contributors": [
+        "joaosens"
+      ],
+      "contributors_status": null,
+      "collaborators": null,
+      "collaborators_status": "http_403"
+    },
     {
       "name": "CinematicScrolltellingPortfolio",
       "full_name": "joaosens/CinematicScrolltellingPortfolio",
@@ -269,7 +303,7 @@
       "archived": false,
       "created_at": "2026-05-02T05:02:42Z",
       "updated_at": "2026-12-05T00:23:02Z",
-      "pushed_at": "2026-12-16T16:35:40Z",
+      "pushed_at": "2026-12-17T12:13:47Z",
       "topics": [],
       "default_branch": "main",
       "html_url": "https://github.com/joaosens/joaosens",
@@ -336,40 +370,6 @@
       "topics": [],
       "default_branch": "main",
       "html_url": "https://github.com/joaosens/GitHubDriven",
-      "contributors": [
-        "joaosens"
-      ],
-      "contributors_status": null,
-      "collaborators": null,
-      "collaborators_status": "http_403"
-    },
-    {
-      "name": "RobloxTiktok",
-      "full_name": "joaosens/RobloxTiktok",
-      "owner_login": "joaosens",
-      "description": "Roblox‑TikTok live game with Node middleware & OBS overlay for interactive streaming",
-      "primary_language": "Luau",
-      "languages": {
-        "Luau": 182886,
-        "TypeScript": 94385,
-        "Python": 1735,
-        "CSS": 1442,
-        "HTML": 774
-      },
-      "stars": 1,
-      "forks": 0,
-      "open_issues": 0,
-      "license_spdx": null,
-      "license_name": null,
-      "visibility": "public",
-      "fork": false,
-      "archived": false,
-      "created_at": "2026-11-27T20:11:47Z",
-      "updated_at": "2026-12-04T19:45:28Z",
-      "pushed_at": "2026-12-04T18:56:22Z",
-      "topics": [],
-      "default_branch": "main",
-      "html_url": "https://github.com/joaosens/RobloxTiktok",
       "contributors": [
         "joaosens"
       ],
